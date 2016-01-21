@@ -1,5 +1,5 @@
 ## Toinen turhasivu
-:sleeping: > :school: > :computer: > :sleeping: > repeat
+:sleeping: > :school: > :hamburger: > :computer: > :sleeping: > repeat
 
 [linkkitesti](http://9gag.com).
 
